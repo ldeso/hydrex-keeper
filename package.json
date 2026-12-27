@@ -22,7 +22,7 @@
     "@types/node": "26.6.6",
     "prettier": "3.10.1",
     "prettier-plugin-sh": "0.20.2",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "prettier": {
     "printWidth": 120,
